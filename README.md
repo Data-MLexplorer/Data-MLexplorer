@@ -13,10 +13,35 @@
 🎯 Focus: Data Science, Machine Learning, and Analytics  
 🧪 Interested in Data Science, model deployment, MLOPs  and real-world ML applications
 
----
+
+
+
+*****************************************************************************************************************************************************
+
+📈 Highlight Project – Response Propensity Model: Insurance Marketing Campaign
+
+A LightGBM classifier that scores insurance customers by likelihood of responding to a policy offer, replacing broad email blasts with a prioritized, high-propensity contact list —> with a custom interactive results dashboard translating model output into business-facing targeting metrics.
+
+![LightGBM](https://img.shields.io/badge/LightGBM-model-02569B)
+![XGBoost](https://img.shields.io/badge/XGBoost-benchmarked-EB0028)
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.8.0-orange?logo=scikit-learn)
+
+Benchmarked 4 models (Logistic Regression, Random Forest, XGBoost, LightGBM) under an 11.3% class imbalance; selected LightGBM on 0.868 PR-AUC / 0.971 ROC-AUC
+Caught and excluded a Random Forest scoring a suspicious 1.000 on both metrics as a likely leakage artifact, rather than reporting the top number
+PR-AUC chosen as the primary metric over accuracy, given the imbalanced target; validated with stratified 5-fold CV and threshold analysis for the precision/recall trade-off
+Leakage-safe preprocessing: train-only median/mode imputation, model-specific categorical encoding (native LightGBM categorical dtype vs. one-hot for linear models)
+Sanity-checked model predictions on an unseen test set against known historical response drivers (prior campaign outcome, contact channel, occupation) to confirm the model amplifies real signal, not noise
+
+Tech Stack: Python, LightGBM, XGBoost,RandomForest,  scikit-learn, pandas
+
+🔗 View Repo
+
+
+----------------------------------------------------------------------------------------------------
 ## 🤖 Highlight Project – PromoDesk: LangGraph Pricing Decision Agent
 
-A retail pricing & promotion decision-support agent built with **LangGraph**, reasoning step-by-step through tool calls to recommend discount depths — with the full reasoning trace visible in a live UI, not just a final answer.
+A retail pricing & promotion decision support agent built with **LangGraph**, reasoning step-by-step through tool calls to recommend discount depths with the full reasoning trace visible in a live UI, not just a final answer.
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-agent-6E56CF)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-green?logo=fastapi)
@@ -35,9 +60,9 @@ A retail pricing & promotion decision-support agent built with **LangGraph**, re
 
 
 
+__________________________________________________________________________________________
 
-
-## 🧠 Highlight Project – Stroke Risk Prediction + LLM Assistant
+# 🧠 Highlight Project – Stroke Risk Prediction + LLM Assistant
 
 A full-stack **Stroke Risk Prediction** system with a FastAPI backend, Streamlit frontend, and an OpenAI-powered health assistant.
 
