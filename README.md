@@ -56,7 +56,7 @@ A retail pricing & promotion decision support agent built with **LangGraph**, re
 
 **Tech Stack:** LangGraph, LangChain, FastAPI, Python, OpenAI GPT/ Claude ANTHROPIC
 
-🔗 [View Repo](https://github.com/Data-MLexplorer/promo-desk-agent)
+🔗 [View Repo](https://github.com/Data-MLexplorer/Pricing-Promotion-Decision-Support-Agent)
 
 
 
