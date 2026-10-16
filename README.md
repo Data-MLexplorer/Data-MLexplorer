@@ -6,7 +6,7 @@
 ---
 
 ## 🚀 About Me
-
+💡 Currently learning and working on DEEPLEARNING certification.
 🌟 Passionate about exploring data and building machine learning solutions  
 📊 Turning data into actionable insights  
 💡 Always learning and experimenting with new technologies  
