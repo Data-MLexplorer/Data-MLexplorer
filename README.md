@@ -60,6 +60,28 @@ A retail pricing & promotion decision support agent built with **LangGraph**, re
 
 
 
+----------------------------------------------------------------------------------------------------
+## 🚕 Highlight Project – Self-Driving Taxi Agent: Q-learning vs SARSA (Reinforcement Learning)
+
+Reinforcement learning agents trained to pick up and drop off passengers in the Gymnasium Taxi environment in as few steps as possible, with **Q-learning (off-policy)** and **SARSA (on-policy)** both implemented from scratch and compared head to head.
+
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![Gymnasium](https://img.shields.io/badge/Gymnasium-RL-0081A5)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c)
+
+- Implemented tabular Q-learning and SARSA from scratch (epsilon-greedy policy, 500 states × 6 actions), no RL libraries
+- Q-learning agent went from about -800 return (random wandering) to a stable ~+8 within roughly 400 episodes
+- Compared learning curves with a 50-episode moving average over raw returns to separate the trend from exploration noise
+- Diagnosed a SARSA failure mode that the raw curve hid: **53% of late training episodes hit the 200-step limit** (exactly -200 return) while successful episodes averaged +7.9, tracing it to exploration and update-rule details rather than a plotting issue
+- Tuned learning rate, discount factor, and epsilon decay, and visualized the learned policy in the Taxi GUI
+
+**Tech Stack:** Python, Gymnasium, NumPy, Matplotlib
+
+🔗 [View Repo](https://github.com/Data-MLexplorer/[your-repo-name])
+
+
+
 __________________________________________________________________________________________
 
 # 🧠 Highlight Project – Stroke Risk Prediction + LLM Assistant
@@ -85,6 +107,13 @@ A full-stack **Stroke Risk Prediction** system with a FastAPI backend, Streamlit
 > 🔬 Disclaimer: This project is for educational purposes only and must not be used for real medical decisions. Always consult qualified healthcare professionals.
 
 ## 💼 Featured Projects
+
+### 🚕 Self-Driving Taxi Agent – Reinforcement Learning (Q-learning vs SARSA)
+Trained taxi-driver agents with tabular Q-learning and SARSA, both implemented from scratch, and compared their learning curves in the Gymnasium Taxi environment.  
+**Highlights:** off-policy vs on-policy comparison, epsilon-greedy exploration, hyperparameter tuning, moving-average learning curves, failure-rate analysis of SARSA's stalled convergence.  
+🔗 [View Repo](https://github.com/Data-MLexplorer/SelfDrivingTaxiAgent)
+
+---
 
 ### 🧠 Stroke Risk Prediction + LLM Assistant – ML + FastAPI + Streamlit
 Full-stack stroke risk prediction app with a FastAPI backend, dark-themed Streamlit UI, and an OpenAI GPT-4o health assistant for interpreting results.  
@@ -152,6 +181,7 @@ Check out my [repositories](https://github.com/Data-MLexplorer?tab=repositories)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Gymnasium](https://img.shields.io/badge/Gymnasium-0081A5?style=for-the-badge&logoColor=white)
 
 ### Visualization
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
