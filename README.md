@@ -6,12 +6,20 @@
 ---
 
 ## 🚀 About Me
-💡 Currently learning and working on DEEPLEARNING certification.
-🌟 Passionate about exploring data and building machine learning solutions  
-📊 Turning data into actionable insights  
-💡 Always learning and experimenting with new technologies  
-🎯 Focus: Data Science, Machine Learning, and Analytics  
-🧪 Interested in Data Science, model deployment, MLOPs  and real-world ML applications
+# Hi there, I'm Deep Sharma 👋
+### Data Scientist | Machine Learning | Applied AI
+
+I build machine learning systems that go from messy data to something people can actually use: models that rank customers by likelihood to respond, agents that explain their pricing decisions step by step, and apps that put predictions behind a clean interface.
+
+I care about getting the evaluation right, not just getting a high score. I've thrown out a model that scored a suspiciously perfect 1.000 as likely leakage, chosen PR-AUC over accuracy for an imbalanced target, and dug into a reinforcement learning agent whose reward curve looked fine but failed 53% of its episodes.
+
+## 🚀 About Me
+🔭 **What I build:** Predictive models for business decisions (propensity scoring, forecasting), LLM agents with LangGraph, and reinforcement learning agents  
+🧪 **How I work:** Leakage-safe preprocessing, the right metric for the problem, and failure analysis beyond the headline number  
+🚢 **Shipping:** FastAPI backends, Streamlit and custom dashboards, and agents with a live reasoning trace  
+🌱 **Currently:** Working through my Deep Learning certification and going deeper on reinforcement learning, model deployment, and MLOps  
+🎯 **Looking for:** [roles, e.g. Data Scientist / ML Engineer / Applied AI]  
+📫 **Let's talk:** [LinkedIn](https://www.linkedin.com/in/ds-deep-sharma/)
 
 
 
